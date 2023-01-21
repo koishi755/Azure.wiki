@@ -32,6 +32,14 @@
 　「組織名」「初期ドメイン名」、「場所」を入力し、「次：確認および作成」をクリックします。<br>
 ![image](https://user-images.githubusercontent.com/46124641/213877814-6c4223f3-c248-4a0c-811d-1e26d145b335.png)
 
-<br>
-　
+
+
+
+
+　内容に問題がなかったら「作成」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/213877905-2eb20288-f654-49b4-bc67-3320dce24199.png)
+
+
+
 
