@@ -30,7 +30,9 @@
 
 <br>
 　「組織名」「初期ドメイン名」、「場所」を入力し、「次：確認および作成」をクリックします。<br>
-![image](https://user-images.githubusercontent.com/46124641/213878121-f587836a-8d50-4f72-a56c-72c45951d6a9.png)
+
+![image](https://user-images.githubusercontent.com/46124641/213878172-5b0d397f-ae21-47b6-b39b-6e17ff16a011.png)
+
 
 <br>
 
