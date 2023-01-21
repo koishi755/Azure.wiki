@@ -34,11 +34,4 @@
 
 <br>
 　
-　内容に問題がなかったら「作成」をクリックします。<br>
-
-![image](https://user-images.githubusercontent.com/46124641/213877905-2eb20288-f654-49b4-bc67-3320dce24199.png)
-
-
-
-
 
