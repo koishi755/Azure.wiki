@@ -35,7 +35,8 @@
 <br>
 　
 　内容に問題がなかったら「作成」をクリックします。<br>
-![image](https://user-images.githubusercontent.com/46124641/213877878-e414ed27-0a43-4d9c-b41a-14b72de9ec82.png)
+![image](https://user-images.githubusercontent.com/46124641/213877905-2eb20288-f654-49b4-bc67-3320dce24199.png)
+
 
 
 
