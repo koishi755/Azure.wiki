@@ -10,5 +10,26 @@
 　Azure ADを使用するには、Azure ADテナント（ディレクトリ）を作成する必要があります。Azure ADテナントの作成は必須なため、初めてAzureを契約する際に自動的にAzure ADテナントが作成されます。O365などで作成したテナントを使用することもできます。
 
 ## 2-1 Azure AD テナントの作成
-
+　「Azure Active Directory」をクリックします。<br>
 ![image](https://user-images.githubusercontent.com/46124641/213877562-a8cdc322-52f2-4af0-80c0-41b1c57a292f.png)
+
+<br>
+
+　「テナントの管理」をクリックします。<br>
+![image](https://user-images.githubusercontent.com/46124641/213877665-34854f15-d94b-4600-ae24-8ca2bf08fb89.png)
+
+<br>
+
+　「作成」をクリックします。<br>
+![image](https://user-images.githubusercontent.com/46124641/213877717-aaf0f0ed-d3c5-4f97-8775-d42800eaaa16.png)
+
+<br>
+
+　「Azure Active Directory」にチェックを入れ、「次：構成」をクリックします。<br>
+![image](https://user-images.githubusercontent.com/46124641/213877743-7e1d8f10-c944-4cdf-955a-84bf9407f5c6.png)
+
+<br>
+
+
+
+
