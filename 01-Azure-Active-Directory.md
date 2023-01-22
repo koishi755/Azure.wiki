@@ -52,12 +52,13 @@
 ## 2-3 Azure AD グループ
 　Azure AD グループはセキュリティーやアクセス権をまとめて設定することができます。Azure AD グループを各ユーザーに割り当てることが管理を簡易にすることができます。<br>
 
-## 2-3-1 Azure AD グループの作成
+### 2-3-1 Azure AD グループの作成
 　「グループ」をクリックします。<br>
 ![image](https://user-images.githubusercontent.com/46124641/213922418-b5884d51-69e3-48dd-85ed-ba3c7a000ad4.png)
 
 <br>
+　「新しいグループ」をクリックします。<br>
+![image](https://user-images.githubusercontent.com/46124641/213922530-4f7cb2fd-5404-4bb3-8a22-00f725c3e8f8.png)
 
-
-
+<br>
 
