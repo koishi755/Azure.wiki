@@ -62,3 +62,10 @@
 
 <br>
 
+　今回は以下のように入力してグループを作成してみます。<br>
+![image](https://user-images.githubusercontent.com/46124641/213922620-48bd62d1-3ba3-4407-a070-3740a4fb064b.png)
+
+<br>
+
+
+
