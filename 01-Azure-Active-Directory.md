@@ -49,10 +49,18 @@
 
 <br>
 
-## 2-3 Azure AD グループ
+## 2-3 Azure ユーザー
+
+![image](https://user-images.githubusercontent.com/46124641/213972424-72d9e560-65d9-42e8-8f87-d817237a3917.png)
+
+
+![image](https://user-images.githubusercontent.com/46124641/213972383-68f8dd0f-46e4-40e1-82db-fe00c01c3c1c.png)
+
+
+## 2-4 Azure AD グループ
 　Azure AD グループはセキュリティーやアクセス権をまとめて設定することができます。Azure AD グループを各ユーザーに割り当てることが管理を簡易にすることができます。<br>
 
-### 2-3-1 Azure AD グループの作成
+### 2-4-1 Azure AD グループの作成
 　「グループ」をクリックします。<br>
 ![image](https://user-images.githubusercontent.com/46124641/213922418-b5884d51-69e3-48dd-85ed-ba3c7a000ad4.png)
 
@@ -69,7 +77,7 @@
 
 <br>
 
-## 2-4 セルフパスワードリセット
+## 2-5 セルフパスワードリセット
 
 　Azure AD Premiumではユーザー自身がパスワードをリセットする「セルフパスワードリセット」が利用可能です。以下のようにグループ単位で設定することができます。<br>
 
