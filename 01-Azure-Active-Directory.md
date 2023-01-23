@@ -214,14 +214,11 @@
 <br>
 
 　今回はリソースグループにタグが必要なポリシーを作成してみます。<br>　
-
 ![image](https://user-images.githubusercontent.com/46124641/214111410-e88b8f67-c969-4268-afb4-de8b6668b0ea.png)
 
 <br>
 
 　ポリシー定義後、リソースグループにタグを付けずに作成しようとしたら以下のエラーが表示されました。<br>　
-
-
 ![image](https://user-images.githubusercontent.com/46124641/214111854-dfa4de74-b599-4836-8777-19c0d7094a0f.png)
 
 <br>
@@ -229,6 +226,10 @@
 
 ## 4-7 管理グループ
 　管理グループはサブスクリプションをまとめるグループです。ポリシーをサブスクリプションに対して割り当てれば、そのサブスクリプション内では有効です。しかしサブスクリプションが複数ある場合、サブスクリプションごとにポリシーを割り当てる必要があります。管理グループを使用するとその管理グループ配下にポリシーが適用されます。<br>
+
+[参考URL](https://learn.microsoft.com/ja-jp/azure/governance/management-groups/overview)
+
+![image](https://user-images.githubusercontent.com/46124641/214113113-09b9e07e-086c-4c47-a60b-4ad27269a4d5.png)
 
 
 
