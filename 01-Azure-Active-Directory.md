@@ -71,10 +71,14 @@
 
 ## 2-4 セルフパスワードリセット
 
-　Azure AD Premiumではユーザー自身がパスワードをリセットする「セルフパスワードリセット」が利用可能です。
+　Azure AD Premiumではユーザー自身がパスワードをリセットする「セルフパスワードリセット」が利用可能です。以下のようにグループ単位で設定することができます。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/213958608-9fbc1233-524c-4451-b183-9045e3754a05.png)
+
+
+　こちらはAzure AD Premiumではないため以下のように表示されています。<br>
+
 ![image](https://user-images.githubusercontent.com/46124641/213958181-947e4702-2d63-4832-ad71-2cc6976bd6ae.png)
 
-
-![image](https://user-images.githubusercontent.com/46124641/213950727-d6fe140e-eefe-487b-9c6c-cacd7ae7bbb8.png)
-
+<br>
 
