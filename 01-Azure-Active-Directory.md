@@ -231,6 +231,23 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/214113113-09b9e07e-086c-4c47-a60b-4ad27269a4d5.png)
 
+<br>
+
+
+### 4-7-1 管理グループの作成
+
+![image](https://user-images.githubusercontent.com/46124641/214121258-d7035775-9982-40a8-8c10-03e644fc09f3.png)
+
+
+![image](https://user-images.githubusercontent.com/46124641/214121475-400bdbad-7c31-4308-bb23-7d4f7952294d.png)
+
+
+![image](https://user-images.githubusercontent.com/46124641/214121608-5e4b7ef6-989a-4f0d-9301-1974e3e6ac8c.png)
+
+
+![image](https://user-images.githubusercontent.com/46124641/214121941-70a148ca-b361-4b30-b252-6afbf61edbd6.png)
+
+
 
 
 
