@@ -191,7 +191,15 @@
 
 　
 
+## 4-4 コストの分析
 
+
+![image](https://user-images.githubusercontent.com/46124641/214105513-0f171cbc-4ffd-440c-9fb5-11778d361576.png)
+
+
+## 4-5 Advisor
+
+![image](https://user-images.githubusercontent.com/46124641/214105624-0d7b5e68-dced-4aee-a047-219eff9ca70d.png)
 
 
 
