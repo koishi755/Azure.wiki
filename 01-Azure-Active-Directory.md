@@ -160,15 +160,32 @@
 
 1. 「ロック」をクリックします。
 1. 「ロック名」を入力します。
+1. 「読み取り専用」または「削除」を選択します。
 1. 「OK」をクリックします。<br>
 
-![image](https://user-images.githubusercontent.com/46124641/214098008-70560328-c1dd-422b-a64f-35e17f5ae3a5.png)
+![image](https://user-images.githubusercontent.com/46124641/214101875-85f38630-acb0-41ce-9406-071265a884f8.png)
 
 <br>
 
 ロックされていると以下のようにリソースグループが削除できません。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/214098637-43d39d72-324f-4da2-abb6-10956ab2722e.png)
+
+## 4-3 コストのアラート
+
+　予め設定した予算に基づいて管理者にアラートを送信することができます。<br>
+
+
+### 4-3-1 コストのアラート
+
+![image](https://user-images.githubusercontent.com/46124641/214100941-deaba5bf-7e6c-4c1d-a532-00179989e308.png)
+
+
+![image](https://user-images.githubusercontent.com/46124641/214101143-29bb1c34-c173-4738-a1f3-6e003b277f48.png)
+
+![image](https://user-images.githubusercontent.com/46124641/214101563-9a0faaca-dd8d-4ee9-8586-004087ee1d50.png)
+
+
 
 
 
