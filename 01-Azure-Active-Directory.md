@@ -192,12 +192,14 @@
 　
 
 ## 4-4 コストの分析
-
+　コストの分析ではコストの分析レポートを作成することができます。またタグを使ったフィルタリングも可能です。（私の画面では新しいアカウントなのでまだ何も表示されていない）<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/214105513-0f171cbc-4ffd-440c-9fb5-11778d361576.png)
 
 
 ## 4-5 Advisor
+
+　Advisorは使用されていないリソースやサイズが適切でないリソースを識別してくれます。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/214105624-0d7b5e68-dced-4aee-a047-219eff9ca70d.png)
 
