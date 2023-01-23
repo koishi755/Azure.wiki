@@ -164,6 +164,13 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/214098008-70560328-c1dd-422b-a64f-35e17f5ae3a5.png)
 
+<br>
+
+ロックされていると以下のようにリソースグループが削除できません。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/214098637-43d39d72-324f-4da2-abb6-10956ab2722e.png)
+
+
 
 　
 
