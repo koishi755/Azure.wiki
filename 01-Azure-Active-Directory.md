@@ -129,6 +129,10 @@
 <br>
 
 
+# サブスクリプションとガバナンス
+
+
+![image](https://user-images.githubusercontent.com/46124641/214084994-3c272343-3d82-4ed5-ab55-c991fea18acd.png)
 
 
 
