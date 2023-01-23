@@ -58,7 +58,8 @@
 
 <br>
 　「新しいグループ」をクリックします。<br>
-![image](https://user-images.githubusercontent.com/46124641/213922530-4f7cb2fd-5404-4bb3-8a22-00f725c3e8f8.png)
+![image](https://user-images.githubusercontent.com/46124641/213950781-b499e75b-9e7a-402b-8368-75a828857c4d.png)
+
 
 <br>
 
