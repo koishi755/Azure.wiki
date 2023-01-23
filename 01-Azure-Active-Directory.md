@@ -141,10 +141,10 @@
 [参考URL](https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/ready/landing-zone/design-area/azure-billing-ad-tenant)
 
 
-# 4-1 タグ
+## 4-1 タグ
 　タグはリソースやリソースグループに付与できる簡単な情報です。名前と値で構成され、フィルターなどを掛けることができます。<br>
 
-# 4-1-1 タグの作成
+### 4-1-1 タグの作成
 
 1. 「タグ」をクリックします。
 1. 「名前」「値」を入力します。
@@ -152,11 +152,11 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/214096542-53de68ab-4b8e-4c6a-ac69-167c613520b0.png)
 
-# 4-2 ロック
+## 4-2 ロック
 
 　リソースグループ、各リソースには誤って削除することを防ぐためロックすることができます。<br>
 
-# 4-2-1 ロックの作成
+### 4-2-1 ロックの作成
 
 1. 「ロック」をクリックします。
 1. 「ロック名」を入力します。
