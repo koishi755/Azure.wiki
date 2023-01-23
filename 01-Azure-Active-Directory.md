@@ -91,7 +91,7 @@
 <br>
 
 
-# 3 ロールベースアクセス制御
+# 3 ロールベースアクセス制御（RBAC）
 　ロールベースアクセス制御とはAzure ADにサインインしたユーザーの権限を管理します。（IAMとも呼ばれます。）
 
 [参考URL](https://learn.microsoft.com/ja-jp/azure/role-based-access-control/overview)
@@ -203,5 +203,6 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/214105624-0d7b5e68-dced-4aee-a047-219eff9ca70d.png)
 
-
+## 4-6 Azureポリシー
+ 3 ロールベースアクセス制御（RBAC）はAzure ADユーザーに対してリソースの作成などのアクセスを制限するものでした。Azureポリシーはリソースを作成する際のプロパティを制限するものです。例えば仮想マシンを作成する時、東日本リージョンのみに作成するよう制限することができます。<br>
 
