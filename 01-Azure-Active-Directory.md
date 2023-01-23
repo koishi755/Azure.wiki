@@ -121,6 +121,13 @@
 ![image](https://user-images.githubusercontent.com/46124641/214037022-bdebc9b8-7125-454b-a658-a3ed71c0ed33.png)
 
 <br>
+　
+　以下のようにview_groupに所属しているユーザーはVMを作成することができません。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/214037561-952547aa-842c-4018-b4f0-10aa089b3114.png)
+
+<br>
+
 
 
 
