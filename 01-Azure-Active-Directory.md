@@ -99,15 +99,29 @@
 ## 3-1 ロールの割り当て
 
 
+　今回はサブスクリプションにロールを割り当てます。<br>
+
+1. 「アクセス制御」をクリックします。
+1. 「追加」をクリックします。
+1. 「ロールの割り当ての追加」をクリックします。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/214036525-3709ccfb-ea52-4788-a914-0d6fbbb2c8a4.png)
 
+<br>
+
+　閲覧者を選択し、「次へ」をクリックします。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/214036804-fce0ad0e-11be-48b2-b3b0-a3b72615e0ba.png)
 
+<br>
 
+
+　予め作成しておいたview_groupを選択し、「レビューと割り当て」をクリックします。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/214037022-bdebc9b8-7125-454b-a658-a3ed71c0ed33.png)
+
+<br>
+
 
 
 
