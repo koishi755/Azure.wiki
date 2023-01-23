@@ -245,6 +245,9 @@
 ![image](https://user-images.githubusercontent.com/46124641/214121608-5e4b7ef6-989a-4f0d-9301-1974e3e6ac8c.png)
 
 
+### 4-7-2 Tenant Root Groupへのアクセス権
+　管理グループを初めて作成すると「Tenant Root Group」が自動的に作成され、その配下に全てのサブスクリプションが配置されます。「Tenant Root Group」へのアクセス権は規定では誰にも割り当てられていません。グローバル管理者だけが自分自身をルート管理グループに昇格することができます。<br>
+
 ![image](https://user-images.githubusercontent.com/46124641/214121941-70a148ca-b361-4b30-b252-6afbf61edbd6.png)
 
 
