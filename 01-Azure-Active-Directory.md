@@ -206,3 +206,23 @@
 ## 4-6 Azureポリシー
  3 ロールベースアクセス制御（RBAC）はAzure ADユーザーに対してリソースの作成などのアクセスを制限するものでした。Azureポリシーはリソースを作成する際のプロパティを制限するものです。例えば仮想マシンを作成する時、東日本リージョンのみに作成するよう制限することができます。<br>
 
+### 4-6-1 ポリシーの定義
+
+　ポリシーをクリックします。<br>
+![image](https://user-images.githubusercontent.com/46124641/214111283-00b9a851-0bff-4ae1-9453-040d99949e3c.png)
+
+<br>
+
+　今回はリソースグループにタグが必要なポリシーを作成してみます。<br>　
+
+![image](https://user-images.githubusercontent.com/46124641/214111410-e88b8f67-c969-4268-afb4-de8b6668b0ea.png)
+
+<br>
+
+　ポリシー定義後、リソースグループにタグを付けずに作成しようとしたら以下のエラーが表示されました。<br>　
+
+![image](https://user-images.githubusercontent.com/46124641/214111555-feb540e4-34f2-4e70-984b-0bb6824de9db.png)
+
+
+
+
