@@ -129,11 +129,13 @@
 <br>
 
 
-# サブスクリプションとガバナンス
+# 4 サブスクリプションとガバナンス
 
 
 ![image](https://user-images.githubusercontent.com/46124641/214084994-3c272343-3d82-4ed5-ab55-c991fea18acd.png)
 
+
+[参考URL](https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/ready/landing-zone/design-area/azure-billing-ad-tenant)
 
 
 
