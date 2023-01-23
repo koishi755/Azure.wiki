@@ -96,6 +96,10 @@
 
 [参考URL](https://learn.microsoft.com/ja-jp/azure/role-based-access-control/overview)
 
+## 3-1 ロールの割り当て
 
+
+
+![image](https://user-images.githubusercontent.com/46124641/214036525-3709ccfb-ea52-4788-a914-0d6fbbb2c8a4.png)
 
 
