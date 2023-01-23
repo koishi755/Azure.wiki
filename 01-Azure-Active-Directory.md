@@ -221,8 +221,10 @@
 
 　ポリシー定義後、リソースグループにタグを付けずに作成しようとしたら以下のエラーが表示されました。<br>　
 
-![image](https://user-images.githubusercontent.com/46124641/214111555-feb540e4-34f2-4e70-984b-0bb6824de9db.png)
 
+![image](https://user-images.githubusercontent.com/46124641/214111854-dfa4de74-b599-4836-8777-19c0d7094a0f.png)
+
+<br>
 
 
 
