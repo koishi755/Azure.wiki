@@ -152,6 +152,22 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/214096542-53de68ab-4b8e-4c6a-ac69-167c613520b0.png)
 
+# 4-2 ロック
+
+　リソースグループ、各リソースには誤って削除することを防ぐためロックすることができます。<br>
+
+# 4-2-1 ロックの作成
+
+1. 「ロック」をクリックします。
+1. 「ロック名」を入力します。
+1. 「OK」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/214098008-70560328-c1dd-422b-a64f-35e17f5ae3a5.png)
+
+
+　
+
+
 
 
 
