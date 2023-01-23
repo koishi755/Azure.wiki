@@ -90,3 +90,12 @@
 
 <br>
 
+
+# 3 ロールベースアクセス制御
+　ロールベースアクセス制御とはAzure ADにサインインしたユーザーの権限を管理します。（IAMとも呼ばれます。）
+
+[参考URL](https://learn.microsoft.com/ja-jp/azure/role-based-access-control/overview)
+
+
+
+
