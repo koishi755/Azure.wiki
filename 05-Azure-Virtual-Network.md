@@ -174,11 +174,13 @@
 
 　今回はtest-vnet1からtest-vnet2へのピアリングを作成します。「ピアリング」→「追加」をクリックします。<br>
 
-![image](https://user-images.githubusercontent.com/46124641/217045328-49127ed1-b5f6-46be-8b81-cd3c67ad75ca.png)
-　
+
+![image](https://user-images.githubusercontent.com/46124641/217045890-8b793bd4-2b08-4dca-85f8-9e92ea486426.png)
+
+
 <br>
 
-　「」
+　「」<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/217043169-1c2cff39-c16f-478f-8a69-aea177c841e0.png)
 
