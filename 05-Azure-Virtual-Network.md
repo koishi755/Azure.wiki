@@ -52,4 +52,14 @@
 
 <br>
 
+　「作成」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/216987755-84886563-68ae-415e-8b66-411bdb711fdf.png)
+
+<br>
+
+
+![image](https://user-images.githubusercontent.com/46124641/216988454-24ae3f14-8798-4e2a-8b63-c6f9c9bc7071.png)
+
+
 
