@@ -30,3 +30,18 @@
 1. 「サブネットの追加」をクリックするとサブネットの追加画面が開きます。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/216982347-f6cc9700-3496-49ed-895d-8a96b5962d7e.png)
+
+<br>
+
+1. 「サブネット名」を入力します。
+1. CIDR形式でサブネットのアドレス範囲を設定できます。
+1. NATゲートウェイをアタッチするか指定できます。
+1. サービスでは各サービスにエンドポイントを設定することができます。（COSMOSDBなど）<br>
+
+
+![image](https://user-images.githubusercontent.com/46124641/216983876-702c7845-a4af-4379-b7ce-abf3bd5bfc29.png)
+
+<br>
+
+
+
