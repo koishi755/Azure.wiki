@@ -108,6 +108,19 @@
 
 <br>
 
+　作成したNICの「IP構成」→「追加」からパブリックIPアドレスを追加します。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217020431-b373e4d8-5867-4a45-b57b-fca0081ce2e1.png)
+
+<br>
+　
+　今回は**5-2-2 パブリックIPアドレスの作成**で作成した**test-nic-01-pub-ip01**を関連付けます<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217021350-844ebe7f-e3c8-4b54-8af5-06b3f088b928.png)
+
+<br>
+
+
 
 ### 5-2-3 仮想ネットワークへの接続
 
