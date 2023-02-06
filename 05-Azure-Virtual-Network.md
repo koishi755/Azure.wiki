@@ -165,8 +165,7 @@
 
 
 
-## 5-3 仮想ネットワーク同士の接続
-### 5-3-1 ピアリングサービス
+# 5-3 仮想ネットワーク同士の接続
 
 　VNETとVNETは通常通信することができません。VNETとVNETを通信させるにはピアリングを追加する必要があります。今回は以下のように２つのVNETに所属する仮想マシン同士で接続できるようにしていきます。<br>
 
@@ -175,9 +174,9 @@
 <br>
 
 
+## 5-3-1 ピアリングサービスの作成
 
 　今回はtest-vnet1からtest-vnet2へのピアリングを作成します。「ピアリング」→「追加」をクリックします。<br>
-
 
 ![image](https://user-images.githubusercontent.com/46124641/217045890-8b793bd4-2b08-4dca-85f8-9e92ea486426.png)
 
@@ -217,5 +216,8 @@
 ![image](https://user-images.githubusercontent.com/46124641/217050959-a88adb5a-8da1-4f0e-a655-fbd5909676ab.png)
 
 
+# 5-4 ルートテーブル
 
+
+![image](https://user-images.githubusercontent.com/46124641/217051680-b3c23113-6fbc-4999-b4a4-0cc8609e541b.png)
 
