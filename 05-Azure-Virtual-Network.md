@@ -172,6 +172,10 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/217043569-2546ccad-c7dc-4f82-9ffe-590310eb43bb.png)
 
+<br>
+
+
+
 　今回はtest-vnet1からtest-vnet2へのピアリングを作成します。「ピアリング」→「追加」をクリックします。<br>
 
 
@@ -191,7 +195,26 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/217049466-c71b9bf1-58d2-468f-bf0b-673358fdefb6.png)
 
+<br>
 
+
+　test-vnet1に先程作成したピアリングが表示されます。<br>
+
+
+![image](https://user-images.githubusercontent.com/46124641/217050422-524242a7-e6fb-46e5-967e-5485f73ec669.png)
+
+<br>
+
+　test-vnet2でも作成したピアリングが表示されていればOKです。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217050616-e8ba9cce-27a8-41e6-bdbd-efbcceb3721f.png)
+
+<br>
+
+
+　test-vm01からtest-vm02へpingが通りました。（事前にICMPは許可しています。）<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217050959-a88adb5a-8da1-4f0e-a655-fbd5909676ab.png)
 
 
 
