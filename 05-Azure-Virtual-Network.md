@@ -85,7 +85,11 @@
 ![image](https://user-images.githubusercontent.com/46124641/217019382-b14c3d14-8baa-4553-ae26-e172adbe8f93.png)
 
 <br>
+　作成したNSGから「受信セキュリティ規則」をクリックすると以下のように許可するポートやソースIPアドレスを設定することができます。<br>
 
+![image](https://user-images.githubusercontent.com/46124641/217024589-10d91139-2bf0-42ce-8fcf-cd93bd6cda9a.png)
+
+<br>
 
 
 ### 5-2-4 ネットワークインターフェースの作成
