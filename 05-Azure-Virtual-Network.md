@@ -230,8 +230,7 @@
 
 <br>
 
-
-
-
+　「基本」タブでは名前やリージョンなどを入力します。<br>
+　
 ![image](https://user-images.githubusercontent.com/46124641/217051680-b3c23113-6fbc-4999-b4a4-0cc8609e541b.png)
 
