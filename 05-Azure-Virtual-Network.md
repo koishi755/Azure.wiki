@@ -114,7 +114,7 @@
 
 <br>
 　
-　今回は**5-2-2 パブリックIPアドレスの作成**で作成した**test-nic-01-pub-ip01**を関連付けます<br>
+　今回は **5-2-2 パブリックIPアドレスの作成** で作成した **test-nic-01-pub-ip01** を関連付けます<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/217021350-844ebe7f-e3c8-4b54-8af5-06b3f088b928.png)
 
