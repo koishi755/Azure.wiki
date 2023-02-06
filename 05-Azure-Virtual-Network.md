@@ -22,3 +22,11 @@
 　「基本」タブでは仮想ネットワークの名前やリージョンなどを設定します。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/216979074-934dba2c-a89f-4cab-b06e-7e8807a14c20.png)
+
+
+　「IPアドレス」タブ<br>
+
+1. IPV4のアドレス空間を設定できます。
+1. 「サブネットの追加」をクリックするとサブネットの追加画面が開きます。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/216982347-f6cc9700-3496-49ed-895d-8a96b5962d7e.png)
