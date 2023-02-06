@@ -180,12 +180,17 @@
 
 <br>
 
-　「」<br>
+　ピアリング作成において重要な項目のみ説明します。<br>
+
+1. この仮想マシンネットワーク：ここではtest-vnet1を指します。ピアリングリンク名にtest-vnet1上で作成するピアリング名を入力します。
+1. リモート仮想ネットワーク：test-vnet2を指します。ピアリングリンク名にtest-vnet2上で作成するピアリング名を入力します。
+1. 仮想ネットワーク：接続先の仮想ネットワークを入力します。
+1. 「追加」をクリックします。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/217049316-c5c5953c-b9b5-4b38-aaee-91d7cacc98e4.png)
 
+![image](https://user-images.githubusercontent.com/46124641/217049466-c71b9bf1-58d2-468f-bf0b-673358fdefb6.png)
 
-![image](https://user-images.githubusercontent.com/46124641/217044815-5b774b5a-4019-4722-b2e0-04df44466604.png)
 
 
 
