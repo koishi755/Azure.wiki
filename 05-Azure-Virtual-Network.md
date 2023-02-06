@@ -10,5 +10,15 @@
 
 ![image](https://user-images.githubusercontent.com/46124641/216979438-3940bfd1-89b1-4edb-ba5c-375d22a3888d.png)
 
-　「基本」タブでは
+<br>
+
+　「作成」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/216980139-203d8e9a-03a4-4c3d-b5ef-72e01795868c.png)
+
+
+<br>
+
+　「基本」タブでは仮想ネットワークの名前やリージョンなどを設定します。<br>
+
 ![image](https://user-images.githubusercontent.com/46124641/216979074-934dba2c-a89f-4cab-b06e-7e8807a14c20.png)
