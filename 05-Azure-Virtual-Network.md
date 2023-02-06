@@ -66,6 +66,28 @@
 
 <br>
 
+### 5-2-3 ネットワークセキュリティーグループの作成
+
+　「ネットワークセキュリティーグループ」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217018434-6aed281c-884f-408c-bb48-082fbe5374ec.png)
+
+<br>
+
+　「作成」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217019029-54e772d5-9ecf-431c-a561-94b4a17d1897.png)
+
+<br>
+
+　「基本」タブではネットワークセキュリティーグループの名前やリソースグループを設定します。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217019382-b14c3d14-8baa-4553-ae26-e172adbe8f93.png)
+
+<br>
+
+
+
 ### 5-2-3 ネットワークインターフェースの作成
 
 　「ネットワークインターフェース」をクリックします。<br>
