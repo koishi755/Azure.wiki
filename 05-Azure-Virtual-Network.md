@@ -66,6 +66,22 @@
 
 <br>
 
+### 5-2-4 ネットワークインターフェースの作成
+
+　「ネットワークインターフェース」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217010580-9218d8ab-26a4-4ea5-8f5e-00ddbc3bd3f3.png)
+
+<br>
+
+　「作成」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217011077-57f9d22f-bfe3-46cc-8315-cc82152ca605.png)
+
+<br>
+
+
+
 ### 5-2-3 仮想ネットワークへの接続
 
 　仮想マシン作成時、「ネットワーク」タブから先程作成した仮想ネットワークを選択します。<br>
