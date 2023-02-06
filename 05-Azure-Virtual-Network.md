@@ -5,6 +5,7 @@
 ![image](https://user-images.githubusercontent.com/46124641/216850067-592b2214-4fe6-47d7-905d-9567fe19ae5d.png)
 
 ## 5-2 仮想ネットワークの作成
+### 5-2-1 仮想ネットワークの作成
 
 　「仮想ネットワーク」をクリックします。<br>
 
@@ -43,5 +44,12 @@
 
 <br>
 
+### 5-2-2 パブリックIPアドレスの作成
+
+　パブリックIPアドレスはインターネットから接続するためのIPアドレスです。作成するには「パブリックIPアドレス」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/216986960-acb48dc6-fd56-4992-b225-e93a9fc8fcf4.png)
+
+<br>
 
 
