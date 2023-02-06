@@ -218,6 +218,20 @@
 
 # 5-4 ルートテーブル
 
+　「ルートテーブル」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217052469-8b93acc4-cbc5-44b5-99af-4e6b4b07b0a7.png)
+
+<br>
+
+　「作成」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217052596-761b3a60-cbba-434b-b4fc-207961e19794.png)
+
+<br>
+
+
+
 
 ![image](https://user-images.githubusercontent.com/46124641/217051680-b3c23113-6fbc-4999-b4a4-0cc8609e541b.png)
 
