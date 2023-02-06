@@ -168,10 +168,15 @@
 ## 5-3 仮想ネットワーク同士の接続
 ### 5-3-1 ピアリングサービス
 
+　VNETとVNETは通常通信することができません。VNETとVNETを通信させるにはピアリングを追加する必要があります。今回は以下のように２つのVNETに所属する仮想マシン同士で接続できるようにしていきます。<br>
 
+![image](https://user-images.githubusercontent.com/46124641/217043569-2546ccad-c7dc-4f82-9ffe-590310eb43bb.png)
+
+
+　
 ![image](https://user-images.githubusercontent.com/46124641/217043169-1c2cff39-c16f-478f-8a69-aea177c841e0.png)
 
 
-![image](https://user-images.githubusercontent.com/46124641/217043569-2546ccad-c7dc-4f82-9ffe-590310eb43bb.png)
+
 
 
