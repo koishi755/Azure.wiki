@@ -80,6 +80,8 @@
 
 <br>
 
+　
+![image](https://user-images.githubusercontent.com/46124641/217012501-b84a82e3-bf37-40c9-8858-ec7e4c525f82.png)
 
 
 ### 5-2-3 仮想ネットワークへの接続
