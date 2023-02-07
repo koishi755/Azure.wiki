@@ -234,3 +234,9 @@
 　
 ![image](https://user-images.githubusercontent.com/46124641/217051680-b3c23113-6fbc-4999-b4a4-0cc8609e541b.png)
 
+
+　最終的なルートテーブルを確認するにはNICの「有効なルート」確認することができます。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217335744-4c47ab3c-4407-44c6-9396-fca675d595a0.png)
+
+
