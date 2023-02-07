@@ -81,4 +81,13 @@ nslookup -type=SOA koishicloud.com
 
 ![image](https://user-images.githubusercontent.com/46124641/217334358-5b9e7a83-5489-4d35-b45a-bcfa458e29ef.png)
 
+<br>
+
+　「基本」タブでは設定する項目はDNSゾーンと変わりません。
+
+![image](https://user-images.githubusercontent.com/46124641/217336543-6d381240-9188-4478-adb3-1c64a50b495f.png)
+
+<br>
+
+
 
