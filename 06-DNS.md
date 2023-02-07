@@ -3,7 +3,7 @@
 　Azure DNS は、DNS ドメインのホスティング サービスであり、Microsoft Azure インフラストラクチャを使用した名前解決を提供します。
 
 
-## 6-1-1 DNSゾーンの作成
+## 6-1-1 外部向けDNSゾーンの作成
 
 　「DNS」ゾーンをクリックします。<br>
 
@@ -73,5 +73,9 @@ nslookup -type=SOA koishicloud.com
 ![image](https://user-images.githubusercontent.com/46124641/217331791-eb69397e-96d0-4fc0-ba51-608f863eb4d4.png)
 
 <br>
+
+# 6-2 内部向けDNSゾーンの作成
+
+![image](https://user-images.githubusercontent.com/46124641/217334358-5b9e7a83-5489-4d35-b45a-bcfa458e29ef.png)
 
 
