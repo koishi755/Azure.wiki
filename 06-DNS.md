@@ -24,3 +24,14 @@
 <br>
 
 
+1. 作成したドメイン名
+1. このドメインのレコードを持つ、DNSサーバー。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217310082-ef75d4f7-2cfb-496c-be6d-80e5fd982d11.png)
+
+<br>
+
+
+
+
+
