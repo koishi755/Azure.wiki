@@ -38,6 +38,22 @@
 
 <br>
 
+　以下のコマンドを実行し、委任が完了したか確認します。<br>
+
+```
+nslookup -type=SOA koishicloud.com
+```
+
+<br>
+
+　以下のように表示されれば委任完了です。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217331255-d6bdf605-c874-4cc5-8b38-7fd5be99d29e.png)
+
+<br>
+
+
+
 ## 6-1-3 レコードの追加
 
 1. 「レコードセット」をクリックします。
