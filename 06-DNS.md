@@ -31,7 +31,12 @@
 
 <br>
 
+## 6-1-2 ドメインの委任
+
+　以下はお名前ドットコムの例。上記DNSサーバーを登録し、ドメインを委任します。
 ![image](https://user-images.githubusercontent.com/46124641/217326971-9a65521a-cb81-4b15-83eb-af3481ae186b.png)
+
+<br>
 
 
 
