@@ -3,5 +3,18 @@
 　Azure DNS は、DNS ドメインのホスティング サービスであり、Microsoft Azure インフラストラクチャを使用した名前解決を提供します。
 
 
+## 6-1-1 DNSゾーンの作成
 
-![image](https://user-images.githubusercontent.com/46124641/217300523-f398cc1c-0a75-44a9-be83-64199ad4d5a5.png)
+　「DNS」ゾーンをクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217301051-4bbb3cc7-832d-4729-9348-5483987351a7.png)
+
+<br>
+
+　「作成」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217302190-d2292c60-2e29-4d72-925c-e5b687a6976a.png)
+
+<br>
+
+
