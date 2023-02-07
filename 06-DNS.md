@@ -65,3 +65,13 @@ nslookup -type=SOA koishicloud.com
 1. 「OK」をクリックします。<br>
 
 ![image](https://user-images.githubusercontent.com/46124641/217330156-b29056ec-1bc5-4765-a1c0-25dc74d02462.png)
+
+<br>
+
+　登録したAコードのIPアドレスが表示されれば問題ありません。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217331791-eb69397e-96d0-4fc0-ba51-608f863eb4d4.png)
+
+<br>
+
+
