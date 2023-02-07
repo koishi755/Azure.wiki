@@ -74,7 +74,10 @@ nslookup -type=SOA koishicloud.com
 
 <br>
 
-# 6-2 内部向けDNSゾーンの作成
+# 6-2 プライベートDNSゾーン
+　プライベートDNSゾーンはAzure内での名前解決を行います。<br>
+
+## 6-2-1 内部向けDNSゾーンの作成
 
 ![image](https://user-images.githubusercontent.com/46124641/217334358-5b9e7a83-5489-4d35-b45a-bcfa458e29ef.png)
 
