@@ -17,4 +17,10 @@
 
 <br>
 
+　「基本」タブではリソースグループやDNSゾーン名を入力します。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217302680-7a151d77-9029-4180-903d-5627c312aae6.png)
+
+<br>
+
 
