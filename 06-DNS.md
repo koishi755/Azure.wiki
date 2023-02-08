@@ -120,4 +120,10 @@ nslookup -type=SOA koishicloud.com
 
 <br>
 
+　作成したリンクは自動登録が有効になっています。自動登録が有効になっている場合、仮想ネットワーク内の全ての仮想マシンのプライベートIPアドレスがAレコードに登録されます。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217406824-6849273e-460e-4b59-bade-bae5c2d4241c.png)
+
+<br>
+
 
