@@ -107,5 +107,7 @@ nslookup -type=SOA koishicloud.com
 
 <br>
 
+![image](https://user-images.githubusercontent.com/46124641/217404456-86980d94-d7d2-4fc8-9f6e-96233428b483.png)
+
 
 
