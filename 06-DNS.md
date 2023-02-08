@@ -95,6 +95,12 @@ nslookup -type=SOA koishicloud.com
 
 <br>
 
+　この時点ではdigを実行しても登録したIPアドレスが表示されません。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217401883-57802b92-6324-4693-a4db-9d21bb40eee2.png)
+
+<br>
+
 
 
 
