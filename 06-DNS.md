@@ -128,7 +128,9 @@ nslookup -type=SOA koishicloud.com
 
 　vm02作成後、vm02のプライベートIPアドレスがAレコードに自動的に登録されました。<br>
 
-![image](https://user-images.githubusercontent.com/46124641/217407276-6135c881-7929-4073-946b-9a6bd2643d26.png)
+
+![image](https://user-images.githubusercontent.com/46124641/217407712-0e48aac8-79c1-47ac-8b6e-4a8fdb585c12.png)
+
 
 <br>
 
