@@ -89,5 +89,12 @@ nslookup -type=SOA koishicloud.com
 
 <br>
 
+　DNSゾーンと同じようにレコードを登録していきます。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217401029-fc84c6b8-8594-4662-bd35-099d10a78d4c.png)
+
+<br>
+
+
 
 
