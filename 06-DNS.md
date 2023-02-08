@@ -107,7 +107,17 @@ nslookup -type=SOA koishicloud.com
 
 <br>
 
+　接続する仮想ネットワークなどを選択します。<br>
+
 ![image](https://user-images.githubusercontent.com/46124641/217404456-86980d94-d7d2-4fc8-9f6e-96233428b483.png)
 
+<br>
+
+
+　リンク作成後、名前解決できることが確認できました。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217404674-6bba4191-e08e-4462-b956-15d1c2ed0782.png)
+
+<br>
 
 
