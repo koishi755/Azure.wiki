@@ -101,6 +101,11 @@ nslookup -type=SOA koishicloud.com
 
 <br>
 
+　「仮想ネットワークリンク」をクリックします。<br>
+
+![image](https://user-images.githubusercontent.com/46124641/217402080-3cd5aea0-80d1-427b-996d-1a3c64ab2819.png)
+
+<br>
 
 
 
